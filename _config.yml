@@ -18,3 +18,4 @@ plugins:
 # Optional extras
 timezone: America/New_York
 permalink: /:year/:month/:day/:title.html
+
