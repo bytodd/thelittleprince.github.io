@@ -1,15 +1,20 @@
-title: I am Todd 
+title: Todd Smith
 description: >-
   Wanderlusting through the evolving world of identity, connecting threads
   between pop culture, technology, and people — and showing how digital identity
   serves as the compass of our connected world.
 
+# Your site URL (user site: no baseurl needed)
 url: "https://iam-todd.github.io"
-baseurl: ""                      # user site = empty
+baseurl: ""  
 
+# GitHub Pages theme
 remote_theme: pages-themes/time-machine@v0.2.0
+
+# Required for remote_theme to work
 plugins:
   - jekyll-remote-theme
 
-timezone: America/New_York       # or your preference
+# Optional extras
+timezone: America/New_York
 permalink: /:year/:month/:day/:title.html
